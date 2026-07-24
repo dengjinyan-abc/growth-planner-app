@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>个人成长计划</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./styles.css?v=9" />
+  </head>
+  <body>
+    <main class="phone-shell view-home" aria-label="个人成长计划 App">
+      <header class="status-bar">
+        <span id="clockSmall">10:31</span>
+        <span class="signal">▮▮▮ Wi-Fi ▰</span>
+      </header>
+
+      <section class="app-top">
+        <div>
+          <p id="dateLine" class="date-line">2026年7月24日 周五</p>
+          <h1 id="bigClock">10:31</h1>
+          <p id="greeting" class="greeting">今天也在成为更好的自己</p>
+        </div>
+        <div class="period-control home-period" aria-label="首页周切换">
+          <button data-period-prev="home" type="button">‹</button>
+          <button id="homePeriod" class="period-display" data-period-picker="home" type="button">本周</button>
+          <button data-period-next="home" type="button">›</button>
+        </div>
+      </section>
+
+      <nav class="tab-strip" aria-label="主导航">
+        <button class="tab active" data-view="home">⌂<span>首页</span></button>
+        <button class="tab" data-view="tasks">▣<span>任务</span></button>
+        <button class="tab" data-view="sport">↔<span>运动</span></button>
+        <button class="tab" data-view="study">▰<span>学习</span></button>
+        <button class="tab" data-view="me">◎<span>我的</span></button>
+      </nav>
+
+      <div class="content">
+        <section id="home" class="view active">
+          <article class="panel progress-panel">
+            <div>
+              <h2>本周进度</h2>
+              <div class="ring" id="progressRing"><span id="progressPercent">0%</span></div>
+            </div>
+            <div class="progress-copy">
+              <strong id="progressCount">0 / 0 完成</strong>
+              <div class="bar"><span id="progressBar"></span></div>
+            </div>
+          </article>
+
+          <article class="panel">
+            <div class="section-title">
+              <h2>对自己满意度</h2>
+              <strong><span id="scoreValue">8.5</span><small>/10</small></strong>
+            </div>
+            <input id="scoreInput" class="range" type="range" min="1" max="10" step="0.5" value="8.5" />
+            <div id="stars" class="stars" aria-hidden="true"></div>
+          </article>
+
+          <article class="panel habit-panel">
+            <div class="section-title">
+              <h2>每日习惯</h2>
+              <button id="jumpToday" class="small-action" type="button">今天</button>
+            </div>
+            <form id="habitForm" class="habit-form">
+              <input id="habitInput" type="text" placeholder="添加习惯，例如：喝水、早睡、背单词" autocomplete="off" />
+              <button type="submit">＋</button>
+            </form>
+            <div id="weekHeader" class="week-header"></div>
+            <div id="habitRows" class="habit-rows"></div>
+          </article>
+        </section>
+
+        <section id="tasks" class="view">
+          <div class="page-title compact-title">
+            <h2>任务</h2>
+            <div class="period-control" aria-label="任务日期切换">
+              <button data-period-prev="tasks" type="button">‹</button>
+              <button id="taskPeriod" class="period-display" data-period-picker="tasks" type="button">今天</button>
+              <button data-period-next="tasks" type="button">›</button>
+            </div>
+          </div>
+          <form id="taskForm" class="task-compose">
+            <input id="taskInput" type="text" placeholder="写下今天要完成的计划" autocomplete="off" />
+            <button type="submit">添加</button>
+          </form>
+          <div class="segmented">
+            <button class="active" data-task-filter="todo">待完成</button>
+            <button data-task-filter="done">已完成</button>
+          </div>
+          <article class="panel task-card">
+            <div class="section-title">
+              <h2 id="taskFilterTitle">待完成</h2>
+              <small id="taskFilterCount">0</small>
+            </div>
+            <div id="taskList" class="task-list"></div>
+          </article>
+        </section>
+
+        <section id="sport" class="view">
+          <div class="page-title compact-title">
+            <h2>运动</h2>
+            <div class="period-control" aria-label="运动月份切换">
+              <button data-period-prev="sport" type="button">‹</button>
+              <button id="sportPeriod" class="period-display" data-period-picker="sport" type="button">2026年7月</button>
+              <button data-period-next="sport" type="button">›</button>
+            </div>
+          </div>
+          <article class="panel calendar-panel">
+            <div class="weekdays"><span>日</span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span></div>
+            <div id="calendarGrid" class="calendar-grid"></div>
+          </article>
+          <article class="stats-row">
+            <div class="training-summary">
+              <span>本月训练</span>
+              <strong><b id="monthWorkoutCount">0</b> 次</strong>
+            </div>
+          </article>
+          <article class="panel day-workout">
+            <div class="section-title">
+              <h2 id="selectedSportDate">今天</h2>
+              <button id="addWorkout" class="small-action" type="button">＋ 添加</button>
+            </div>
+            <div id="workoutDetail" class="workout-detail"></div>
+          </article>
+        </section>
+
+        <section id="study" class="view">
+          <div class="page-title compact-title">
+            <h2>学习</h2>
+            <div class="period-control" aria-label="学习日期切换">
+              <button data-period-prev="study" type="button">‹</button>
+              <button id="studyPeriod" class="period-display" data-period-picker="study" type="button">今天</button>
+              <button data-period-next="study" type="button">›</button>
+            </div>
+          </div>
+          <article class="panel">
+            <form id="studyForm" class="inline-form">
+              <input id="studyInput" type="text" placeholder="今天学了什么？" autocomplete="off" />
+              <button type="submit">添加</button>
+            </form>
+            <div id="studyList" class="study-list"></div>
+          </article>
+          <article class="panel reading-card">
+            <h2>Today's Reading</h2>
+            <p id="readingText"></p>
+            <button id="toggleTranslation" class="text-button" type="button">查看翻译⌄</button>
+            <p id="translationText" class="translation hidden"></p>
+          </article>
+          <article class="panel quote-card">
+            <div class="section-title">
+              <h2>今日励志语录</h2>
+              <button id="newQuote" class="heart-button" type="button" aria-label="换一句">♡</button>
+            </div>
+            <p id="quoteText"></p>
+          </article>
+        </section>
+
+        <section id="me" class="view">
+          <div class="page-title compact-title"><h2>我的</h2></div>
+          <article class="profile-card">
+            <div class="avatar">M</div>
+            <div>
+              <strong>MOMO</strong>
+              <p>持续成长中</p>
+            </div>
+            <span>›</span>
+          </article>
+          <article class="grid-stats">
+            <div><span>▣</span><strong id="statDone">0项</strong><small>本月完成</small></div>
+            <div><span>🔥</span><strong id="statStreak">0天</strong><small>连续打卡</small></div>
+            <div><span>↔</span><strong id="statWorkout">0次</strong><small>运动记录</small></div>
+            <div><span>▰</span><strong id="statStudy">0条</strong><small>学习记录</small></div>
+          </article>
+          <article class="panel tools-list">
+            <h2>成长工具</h2>
+            <button data-tool="summary">Done List 总结<span>›</span></button>
+            <button data-tool="quote">随机励志语录<span>›</span></button>
+            <button data-tool="reading">英语短文<span>›</span></button>
+            <button id="backupButton">数据备份<span>›</span></button>
+          </article>
+          <article class="panel achievements">
+            <h2>本周成就</h2>
+            <div class="achievement-row">
+              <div><span>☾</span><small id="habitBadgeA">添加习惯后统计</small></div>
+              <div><span>💧</span><small id="habitBadgeB">七日打卡 0 次</small></div>
+              <div><span>👟</span><small id="sportBadge">本周运动 0 次</small></div>
+            </div>
+          </article>
+        </section>
+      </div>
+    </main>
+
+    <dialog id="modal">
+      <form method="dialog">
+        <button class="modal-close" aria-label="关闭">×</button>
+      </form>
+      <h2 id="modalTitle"></h2>
+      <div id="modalBody"></div>
+    </dialog>
+
+    <script src="./app.js?v=9"></script>
+  </body>
+</html>
