@@ -16,14 +16,156 @@ const seedTasks = [
 ];
 
 const quotes = [
-  "你今天的努力，决定了你明天的高度。",
-  "别急着完美，先稳定地出现。",
-  "真正的成长，是把普通的一天认真过完。",
-  "把计划做小，把行动做实，结果会自己长出来。",
-  "每天留下一点证据，你会慢慢相信自己。"
+  "真正拉开差距的，往往不是爆发力，而是你愿意重复的那一点耐心。",
+  "别急着证明自己很厉害，先证明自己很稳定。",
+  "今天完成的小事，会在未来替你说话。",
+  "你不需要一下子改变人生，只需要认真改变今天的一个动作。",
+  "自律不是压迫自己，而是把选择权慢慢拿回来。",
+  "低谷里的坚持很安静，但它最能塑造人。",
+  "把目标写小一点，把行动做实一点，焦虑就会少一点。",
+  "真正的进步，是你开始尊重那些不起眼的积累。",
+  "别让情绪决定方向，让行动慢慢恢复秩序。",
+  "每天留下一点证据，你会越来越相信自己。",
+  "没有白费的认真，只有暂时看不见的沉淀。",
+  "你可以慢，但不要让自己一直停在原地。",
+  "越是普通的一天，越适合练习成为更好的自己。",
+  "不要等状态完美，行动本身会把状态带回来。",
+  "把注意力放回自己身上，是成长的开始。",
+  "今天不需要赢过所有人，只需要比昨天更清醒一点。",
+  "能长期坚持的计划，才是真正有力量的计划。",
+  "别轻视微小的改变，生活通常就是被它们悄悄改写的。",
+  "你认真过的每一天，都会成为未来的底气。",
+  "先完成，再优化；先行动，再调整。",
+  "你无法控制所有结果，但可以控制今天是否认真开始。",
+  "别把一次失败当成结论，它只是一次反馈。",
+  "真正的自信，来自你一次次兑现对自己的承诺。",
+  "少一点空想，多一点记录，成长会变得具体。",
+  "当你不知道做什么时，就先把手边的小事做好。",
+  "坚持不是每天都热血，而是没热血时也愿意继续。",
+  "你正在培养的习惯，终有一天会反过来保护你。",
+  "别急着和别人比较，先把自己的节奏找回来。",
+  "进步有时很慢，但慢不等于没有发生。",
+  "今天的专注，是送给未来自己的礼物。",
+  "先把生活整理出一个角落，心也会慢慢安静下来。",
+  "真正有效的努力，通常朴素得不太好看。",
+  "不要因为起点普通，就怀疑终点的可能。",
+  "你越能管理小事，越能承受大事。",
+  "把难事拆小，勇气就会变得够用。",
+  "行动会减少恐惧，拖延只会放大想象。",
+  "每天进步一点点，比偶尔拼命更可靠。",
+  "别让完美主义伪装成拖延的理由。",
+  "真正改变你的，是那些没人看见时的选择。",
+  "你不必马上强大，但要开始变得可靠。",
+  "把今天过稳，就是在给明天减负。",
+  "焦虑的时候，先做一件能完成的小事。",
+  "能坚持普通动作的人，最后会拥有不普通的结果。",
+  "别急着否定自己，很多能力都是练出来的。",
+  "今天多一点秩序，明天就少一点混乱。",
+  "好的生活不是等来的，是一点点安排出来的。",
+  "你的耐心，会在看不见的地方生根。",
+  "先别追求惊艳，先追求持续。",
+  "每一次认真复盘，都是下一次进步的入口。",
+  "你愿意面对的问题，才有机会被解决。",
+  "把情绪放一放，把事情往前推一推。",
+  "别让短暂的疲惫，否定长期的方向。",
+  "普通人最强的武器，是长期主义。",
+  "今天少逃避一点，明天就多自由一点。",
+  "你越愿意开始，机会越容易出现。",
+  "真正的成长，常常发生在不舒服但可承受的地方。",
+  "别等别人提醒，你的人生需要你主动管理。",
+  "把想法落到纸上，把计划落到行动里。",
+  "你不是没有时间，只是需要更清楚的优先级。",
+  "能把简单事做好，本身就是一种能力。",
+  "不怕走得慢，只怕一直换方向。",
+  "你今天的克制，会变成明天的从容。",
+  "自律不是冷冰冰的规则，而是对未来的照顾。",
+  "每一个小目标完成后，都在重建你的信心。",
+  "与其等待灵感，不如先给自己一个开始。",
+  "别把困难想成墙，把它当成台阶。",
+  "你认真生活的样子，本身就很有力量。",
+  "减少抱怨，增加行动，局面就会慢慢改变。",
+  "今天读过的书、做过的题、流过的汗，都不会消失。",
+  "真正稳的人，不是没有情绪，而是不被情绪牵着走。",
+  "从现在开始，也比继续等待更接近答案。",
+  "给自己一点时间，很多东西会在坚持中清晰。",
+  "不要小看一次早睡、一次复习、一次运动。",
+  "当你愿意负责，生活就开始交还主动权。",
+  "别怕重复，重复是能力成形的地方。",
+  "保持学习的人，永远给自己留着新可能。",
+  "今天的困难不是惩罚，是训练。",
+  "把目标放远，把脚步放近。",
+  "你不用每天都很厉害，但要每天都不放弃自己。",
+  "真正的改变，往往从一个安静的决定开始。",
+  "别让手机偷走你最清醒的时间。",
+  "把注意力交给重要的事，人生会慢慢变轻。",
+  "你能掌控的越具体，焦虑就越少。",
+  "不要用想象中的失败，阻止现实中的尝试。",
+  "今天的努力可能不起眼，但它正在改变你的惯性。",
+  "先让自己动起来，答案会在路上变清楚。",
+  "越是忙乱，越要守住一个简单习惯。",
+  "你可以休息，但不要长期放弃。",
+  "做一点是一点，完成比空想更有价值。",
+  "把每天当作样本，观察自己，也调整自己。",
+  "别怕承认不足，承认之后才有改进空间。",
+  "坚持不是和别人较劲，是和旧习惯谈判。",
+  "你今天投入的注意力，决定你明天拥有什么。",
+  "生活不会因为计划漂亮而改变，只会因为行动真实而改变。",
+  "别急着看结果，先确认方向和动作是对的。",
+  "能安静地完成一件事，就是很好的开始。",
+  "给重要的事留时间，也是在给自己留未来。",
+  "你越认真对待当下，越不会害怕未来。",
+  "真正的松弛，来自事情在一点点推进。",
+  "每天清理一点混乱，人生就会多一点空间。",
+  "不要追求一下子翻盘，先追求今天不失控。",
+  "你可以普通地开始，但不要随便地结束。",
+  "把每次失败都变成材料，而不是标签。",
+  "真正属于你的能力，别人拿不走。",
+  "与其责怪昨天，不如利用今天。",
+  "清醒比热血更持久，节奏比冲动更可靠。",
+  "每一次主动选择，都是在训练人生的方向盘。",
+  "别让一时的懒散，偷走你长期想要的生活。",
+  "你能坚持多久，很多时候比你开始多猛更重要。",
+  "今天完成一件重要小事，就已经赢回一点主动权。",
+  "把自己照顾好，不是退缩，是续航。",
+  "你不需要向所有人解释，只需要把事情继续做下去。",
+  "稳稳地变好，也是一种很高级的速度。",
+  "真正的成长不是突然闪光，而是持续变亮。",
+  "让行动成为答案，让时间给出证明。",
+  "从一件小事开始，重新建立你和自己的信任。",
+  "愿你今天比昨天更坚定，也更温和。"
 ];
 
 const readings = [
+  {
+    title: "The Library at Midnight",
+    en: "At midnight, the old library seemed almost alive. The lamps above the desks made small islands of light, while the shelves disappeared into darkness. Lina opened a book about explorers and found a note between two pages: \"Curiosity is a map, but patience is the journey.\" She smiled because the sentence felt strangely accurate. During the day, she often rushed from one task to another, anxious to prove that she was making progress. Yet in that quiet room, she realized that knowledge was not a race. It was a conversation with people who had lived, failed, observed, and tried again. When she finally left, the city was silent, but her mind felt bright.",
+    zh: "午夜时分，那座老图书馆仿佛有了生命。桌上的灯形成一小片一小片光，书架则隐入黑暗。莉娜打开一本关于探险家的书，在两页之间发现一张纸条：“好奇心是地图，但耐心才是旅程。”她笑了，因为这句话出奇地准确。白天，她常常急着从一件事赶到另一件事，焦虑地想证明自己正在进步。但在那个安静的房间里，她意识到知识不是赛跑，而是与那些生活过、失败过、观察过、又重新尝试过的人对话。离开时，城市很安静，她的头脑却很明亮。"
+  },
+  {
+    title: "A Message from the Future",
+    en: "Milo found an email scheduled to arrive ten years later, but the sender was himself. It was not dramatic. There were no secret numbers, no warnings about disasters, no promise of sudden wealth. The message simply asked, \"Are you still doing the small things you once considered important?\" He stared at the screen for a long time. He had abandoned several plans because they looked ordinary: reading before sleep, saving a little money, exercising even on busy days. The future version of himself did not sound disappointed, only calm. That calmness was more powerful than pressure. Milo closed the laptop, put on his shoes, and went for a walk.",
+    zh: "米洛收到一封设定在十年后送达的邮件，发件人竟然是他自己。邮件并不戏剧化，没有神秘数字，没有灾难警告，也没有突然致富的承诺。它只是问：“你还在做那些你曾经认为重要的小事吗？”他盯着屏幕看了很久。他曾放弃过几个计划，只因为它们看起来太普通：睡前阅读、存一点钱、忙碌时也运动。未来的自己听起来并不失望，只是平静。那种平静比压力更有力量。米洛合上电脑，穿上鞋，出门散步。"
+  },
+  {
+    title: "The Quiet Experiment",
+    en: "A psychology teacher gave her students an unusual assignment: for one week, they had to notice every moment when they wanted to complain, but say nothing for ten seconds. At first, the class thought it was easy. By Wednesday, they were surprised by how often irritation appeared. A slow elevator, a careless message, a rainy afternoon, a difficult paragraph; each tiny problem demanded attention. The ten-second pause did not make life perfect, but it created space. Some students laughed before they complained. Others chose a better sentence. The teacher explained that self-control is rarely heroic. More often, it is a small delay between impulse and action.",
+    zh: "一位心理学老师给学生布置了一个特别的任务：一周内，每当他们想抱怨时，先沉默十秒。起初，全班都觉得这很简单。到了周三，他们惊讶地发现烦躁出现得如此频繁。慢吞吞的电梯、粗心的信息、下雨的下午、难懂的段落；每个小问题都在争夺注意力。十秒钟的停顿不会让生活变得完美，但它创造了空间。有些学生在抱怨前先笑了出来，有些人换了一种更好的说法。老师解释说，自控很少是英雄式的壮举，它更多时候只是冲动和行动之间的一点延迟。"
+  },
+  {
+    title: "The Cafe Without Wi-Fi",
+    en: "A new cafe opened near the university with a strange rule: no Wi-Fi. Many students entered, looked around, and immediately left. But those who stayed discovered something unusual. Without constant notifications, conversations became longer. People noticed the smell of roasted coffee, the sound of rain against the window, and the expressions on their friends' faces. One student, who usually struggled to finish essays, wrote three pages in an hour. Another finally read a letter from her grandmother. The owner said the rule was not against technology. It was a reminder that attention is valuable precisely because it can be stolen so easily.",
+    zh: "大学附近开了一家新咖啡馆，规则很奇怪：没有 Wi-Fi。许多学生进来，看了一圈，立刻离开。但留下来的人发现了不一样的东西。没有不断弹出的通知，谈话变长了。人们注意到烘焙咖啡的香气、雨打窗户的声音，以及朋友脸上的表情。一个平时很难写完论文的学生，一个小时写了三页。另一个人终于读完了祖母寄来的信。店主说，这条规则并不是反对科技，而是在提醒人们：注意力之所以珍贵，正是因为它太容易被偷走。"
+  },
+  {
+    title: "The Museum of Ordinary Things",
+    en: "In a small town, there was a museum that collected ordinary objects: a cracked bowl, a bus ticket, a pair of worn gloves, and a key that no longer opened anything. Visitors first felt confused. Where were the famous paintings and ancient treasures? Then they read the labels. The bowl had belonged to a family that shared soup during a hard winter. The ticket was from a worker's first trip to the city. The gloves had protected a gardener's hands for twenty years. Slowly, people understood the purpose of the museum. It did not display luxury. It displayed evidence that ordinary life, when observed carefully, is full of meaning.",
+    zh: "在一个小镇上，有一座收藏普通物品的博物馆：有裂纹的碗、一张公交车票、一副磨旧的手套，还有一把再也打不开任何门的钥匙。游客起初很困惑。著名画作和古代珍宝在哪里？随后他们读到了标签。那只碗属于一个曾在寒冬里一起喝汤的家庭；那张车票来自一位工人第一次进城；那副手套保护了一位园丁的双手二十年。慢慢地，人们理解了这座博物馆的意义。它展示的不是奢华，而是证明：普通生活只要被认真观察，就充满意义。"
+  },
+  {
+    title: "A Small Rebellion",
+    en: "Every morning, Nora used to check her phone before she got out of bed. The habit felt harmless, but it quietly decided the mood of her day. One Monday, she tried a small rebellion: she left the phone on the desk and opened the window first. The air was cool, and the street below was waking up slowly. For five minutes, nothing demanded her opinion, her reply, or her comparison. At first, the silence felt unfamiliar. Then it felt generous. Nora did not become a different person in a single morning, but she discovered a useful truth: the first attention of the day should belong to herself.",
+    zh: "诺拉过去每天早上还没起床就先看手机。这个习惯似乎无害，却悄悄决定了她一天的情绪。一个周一，她尝试了一次小小的反抗：把手机留在桌上，先打开窗户。空气很凉，楼下的街道正慢慢醒来。五分钟里，没有任何东西要求她发表看法、立刻回复或进行比较。起初，安静让她不适应；后来，她觉得那是一种慷慨。诺拉并没有在一个早晨变成另一个人，但她发现了一个有用的事实：一天中最早的注意力，应该属于自己。"
+  },
   {
     title: "Small Habits",
     en: "Small habits, when repeated consistently, can transform your life in extraordinary ways. It is not about doing everything perfectly, but about showing up every day and making a little progress. Over time, those tiny actions add up to something remarkable.",
@@ -40,6 +182,7 @@ const readings = [
     zh: "有些日子会很慢，但慢的日子也算数。读一页书、完成一个任务、活动十分钟，都是在建立对自己的信任。用一种可以重复的方式继续前进。"
   }
 ];
+const featuredReadingCount = 6;
 
 const defaultState = () => {
   const todayKey = dateKey(today);
@@ -65,7 +208,11 @@ const defaultState = () => {
     homeWeekStart: dateKey(startOfWeek(today)),
     taskFilter: "todo",
     quoteIndex: 0,
-    readingIndex: 0
+    readingIndex: 0,
+    dailyReadingDate: "",
+    dailyReading: null,
+    readingExpanded: false,
+    translationVisible: false
   };
 };
 
@@ -166,7 +313,6 @@ function getWeekDays() {
 function updateTime() {
   const now = new Date();
   const time = `${pad(now.getHours())}:${pad(now.getMinutes())}`;
-  $("#clockSmall").textContent = time;
   $("#bigClock").textContent = time;
   $("#dateLine").textContent = `${cnDate(now)} ${weekText[now.getDay()]}`;
   const hour = now.getHours();
@@ -187,14 +333,12 @@ function render() {
 }
 
 function renderProgress() {
-  const weekKeys = getWeekDays().map(dateKey);
-  const weekTasks = state.tasks.filter((task) => weekKeys.includes(task.created));
-  const taskDone = weekTasks.filter((task) => task.done).length;
-  const habitTotal = state.customHabits.length * weekKeys.length;
-  const habitDone = state.customHabits.reduce((sum, habit) => {
-    return sum + weekKeys.reduce((count, key) => count + (state.habitLog[habit.id]?.[key] ? 1 : 0), 0);
-  }, 0);
-  const total = Math.max(weekTasks.length + habitTotal, 1);
+  const dayKey = dateKey(today);
+  const dayTasks = state.tasks.filter((task) => task.created === dayKey);
+  const taskDone = dayTasks.filter((task) => task.done).length;
+  const habitTotal = state.customHabits.length;
+  const habitDone = state.customHabits.reduce((sum, habit) => sum + (state.habitLog[habit.id]?.[dayKey] ? 1 : 0), 0);
+  const total = Math.max(dayTasks.length + habitTotal, 1);
   const done = taskDone + habitDone;
   const percent = Math.round((done / total) * 100);
 
@@ -326,10 +470,48 @@ function renderStudies() {
 }
 
 function renderStudyExtras() {
-  const reading = readings[state.readingIndex % readings.length];
-  $("#readingText").innerHTML = `<strong>${reading.title}</strong><br>${reading.en}`;
+  const reading = getTodayReading();
+  const body = state.readingExpanded ? `<br><span>${escapeHtml(reading.en)}</span>` : "";
+  $("#readingText").innerHTML = `<strong>${escapeHtml(reading.title)}</strong>${body}`;
   $("#translationText").textContent = reading.zh;
+  $("#translationText").classList.toggle("hidden", !state.translationVisible);
+  $("#toggleReading").textContent = state.readingExpanded ? "收起阅读⌃" : "展开阅读⌄";
+  $("#toggleTranslation").textContent = state.translationVisible ? "收起翻译⌃" : "查看翻译⌄";
   $("#quoteText").textContent = quotes[state.quoteIndex % quotes.length];
+}
+
+function getTodayReading() {
+  if (state.dailyReadingDate === dateKey(today) && state.dailyReading?.source === "curated" && state.dailyReading?.en) {
+    return state.dailyReading;
+  }
+  return readings[state.readingIndex % featuredReadingCount];
+}
+
+async function refreshDailyReading() {
+  const todayKey = dateKey(today);
+  if (state.dailyReadingDate === todayKey && state.dailyReading?.source === "curated" && state.dailyReading?.en) return;
+  const start = new Date(today.getFullYear(), 0, 0);
+  const dayOfYear = Math.floor((today - start) / 86400000);
+  state.readingIndex = dayOfYear % featuredReadingCount;
+  state.dailyReadingDate = todayKey;
+  state.dailyReading = { ...readings[state.readingIndex], source: "curated" };
+  state.readingExpanded = false;
+  state.translationVisible = false;
+  renderStudyExtras();
+  saveState();
+}
+
+async function loadNextReading({ keepDate = false } = {}) {
+  const todayKey = dateKey(today);
+  state.readingIndex = (state.readingIndex + 1) % featuredReadingCount;
+  state.dailyReadingDate = todayKey;
+  state.dailyReading = { ...readings[state.readingIndex], source: "curated" };
+  if (!keepDate) {
+    state.readingExpanded = false;
+    state.translationVisible = false;
+  }
+  renderStudyExtras();
+  saveState();
 }
 
 function renderStats() {
@@ -428,9 +610,7 @@ function openTool(tool) {
     showModal("随机励志语录", `<p>${quotes[state.quoteIndex]}</p>`);
   }
   if (tool === "reading") {
-    state.readingIndex = (state.readingIndex + 1) % readings.length;
-    render();
-    const reading = readings[state.readingIndex];
+    const reading = getTodayReading();
     showModal("英语短文", `<p><strong>${reading.title}</strong></p><p>${reading.en}</p><details><summary>查看翻译</summary><p>${reading.zh}</p></details>`);
   }
 }
@@ -707,8 +887,22 @@ function bindEvents() {
     render();
   });
 
+  on("#toggleReading", "click", () => {
+    state.readingExpanded = !state.readingExpanded;
+    render();
+  });
+
   on("#toggleTranslation", "click", () => {
-    $("#translationText").classList.toggle("hidden");
+    state.translationVisible = !state.translationVisible;
+    render();
+  });
+
+  on("#newReading", "click", async () => {
+    $("#newReading").textContent = "加载中";
+    $("#newReading").disabled = true;
+    await loadNextReading();
+    $("#newReading").textContent = "换一篇";
+    $("#newReading").disabled = false;
   });
 
   on("#newQuote", "click", () => openTool("quote"));
@@ -779,4 +973,5 @@ bindEvents();
 setView("home");
 updateTime();
 render();
+refreshDailyReading();
 setInterval(updateTime, 1000);

@@ -5,15 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>个人成长计划</title>
     <link rel="icon" href="data:," />
-    <link rel="stylesheet" href="./styles.css?v=9" />
+    <link rel="stylesheet" href="./styles.css?v=17" />
   </head>
   <body>
     <main class="phone-shell view-home" aria-label="个人成长计划 App">
-      <header class="status-bar">
-        <span id="clockSmall">10:31</span>
-        <span class="signal">▮▮▮ Wi-Fi ▰</span>
-      </header>
-
       <section class="app-top">
         <div>
           <p id="dateLine" class="date-line">2026年7月24日 周五</p>
@@ -39,7 +34,7 @@
         <section id="home" class="view active">
           <article class="panel progress-panel">
             <div>
-              <h2>本周进度</h2>
+              <h2>每日进度</h2>
               <div class="ring" id="progressRing"><span id="progressPercent">0%</span></div>
             </div>
             <div class="progress-copy">
@@ -142,9 +137,15 @@
             <div id="studyList" class="study-list"></div>
           </article>
           <article class="panel reading-card">
-            <h2>Today's Reading</h2>
+            <div class="section-title">
+              <h2>Today's Reading</h2>
+              <button id="newReading" class="small-action" type="button">换一篇</button>
+            </div>
             <p id="readingText"></p>
-            <button id="toggleTranslation" class="text-button" type="button">查看翻译⌄</button>
+            <div class="reading-actions">
+              <button id="toggleReading" class="text-button" type="button">展开阅读⌄</button>
+              <button id="toggleTranslation" class="text-button" type="button">查看翻译⌄</button>
+            </div>
             <p id="translationText" class="translation hidden"></p>
           </article>
           <article class="panel quote-card">
@@ -199,6 +200,6 @@
       <div id="modalBody"></div>
     </dialog>
 
-    <script src="./app.js?v=9"></script>
+    <script src="./app.js?v=17"></script>
   </body>
 </html>
