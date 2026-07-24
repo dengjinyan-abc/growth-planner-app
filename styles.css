@@ -494,7 +494,7 @@ h2 {
 .study-item {
   min-height: 54px;
   display: grid;
-  grid-template-columns: 26px 1fr auto;
+  grid-template-columns: 26px minmax(0, 1fr) auto auto;
   align-items: center;
   gap: 10px;
   width: 100%;
@@ -504,6 +504,10 @@ h2 {
   background: #f8fafc;
   text-align: left;
   color: var(--ink);
+}
+
+.study-item {
+  grid-template-columns: 26px minmax(0, 1fr) auto;
 }
 
 .task-item:hover,
@@ -539,6 +543,23 @@ h2 {
   border-radius: 999px;
   padding: 4px 9px;
   font-size: 12px;
+}
+
+.task-delete {
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #fff;
+  color: #94a3b8;
+  font-size: 18px;
+  line-height: 1;
+}
+
+.task-delete:hover {
+  color: #ef4444;
+  background: #fee2e2;
 }
 
 .study-delete {

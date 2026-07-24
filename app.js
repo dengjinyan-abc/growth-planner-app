@@ -368,6 +368,7 @@ function renderTasks() {
             <span class="check">${task.done ? "✓" : ""}</span>
             <span class="task-text">${escapeHtml(task.text)}</span>
             ${task.doneAt ? `<span class="task-time">${task.doneAt}</span>` : ""}
+            <span class="task-delete" data-task-delete="${task.id}" aria-label="删除任务">×</span>
           </button>`
         )
         .join("")
@@ -836,6 +837,12 @@ function bindEvents() {
   });
 
   on("#taskList", "click", (event) => {
+    const remove = event.target.closest("[data-task-delete]");
+    if (remove) {
+      state.tasks = state.tasks.filter((entry) => entry.id !== remove.dataset.taskDelete);
+      render();
+      return;
+    }
     const item = event.target.closest("[data-task-id]");
     if (!item) return;
     const task = state.tasks.find((entry) => entry.id === item.dataset.taskId);
